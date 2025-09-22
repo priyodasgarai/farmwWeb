@@ -22,6 +22,9 @@
               }
             ],
             "styles": [
+               "./node_modules/bootstrap/dist/css/bootstrap.min.css",
+              "./node_modules/font-awesome/css/font-awesome.min.css",
+             
               "src/styles.css"
             ],
             "server": "src/main.server.ts",
@@ -86,5 +89,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "bdc206aa-e731-4b2b-9d4b-dccd11bcf251"
   }
 }
